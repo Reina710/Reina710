@@ -1,0 +1,36 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/activity.mjs
+      - .github/workflows/activity.yml
+
+permissions:
+  contents: write
+
+concurrency: profile-activity
+
+jobs:
+  refresh:
+    if: github.repository == 'Reina710/Reina710' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node scripts/activity.mjs
+      - name: Update the calendar when it changes
+        run: |
+          git add -- assets/activity.svg assets/calendar.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh contribution calendar"
+            git push origin HEAD:main
+          fi

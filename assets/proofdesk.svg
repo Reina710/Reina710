@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="744" height="248" viewBox="0 0 186 62" role="img" aria-labelledby="t">
-<title id="t">ProofDesk · Private project</title>
-<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#102f36"/><stop offset="1" stop-color="#22705e"/></linearGradient></defs>
-<rect width="186" height="62" rx="5" fill="url(#sky)"/>
-<g shape-rendering="crispEdges">
-<g fill="#ffda89"><path opacity="0.36" d="M19 28h1v1h-1zM39 42h1v1h-1zM16 37h1v1h-1zM120 8h1v1h-1zM53 8h1v1h-1zM142 23h1v1h-1zM144 30h1v1h-1zM131 19h1v1h-1zM68 14h1v1h-1zM157 20h1v1h-1zM63 18h1v1h-1zM116 31h1v1h-1zM49 20h1v1h-1zM36 30h1v1h-1zM20 6h1v1h-1zM22 19h1v1h-1zM35 13h1v1h-1zM138 40h1v1h-1zM128 15h1v1h-1zM22 40h1v1h-1zM68 29h1v1h-1zM131 38h1v1h-1zM116 10h1v1h-1zM52 20h1v1h-1zM57 4h1v1h-1zM116 41h1v1h-1z"/><path opacity="0.6" d="M14 16h1v1h-1zM125 12h1v1h-1zM15 14h1v1h-1zM34 10h1v1h-1zM125 6h1v1h-1zM67 26h1v1h-1zM21 35h1v1h-1zM64 7h1v1h-1zM119 35h1v1h-1zM133 42h1v1h-1zM135 37h1v1h-1zM10 20h1v1h-1zM44 8h1v1h-1zM59 4h1v1h-1zM130 20h1v1h-1zM56 25h1v1h-1zM33 22h1v1h-1zM119 12h1v1h-1zM141 29h1v1h-1z"/><path opacity="0.88" d="M67 7h1v1h-1zM128 23h1v1h-1zM70 21h1v1h-1zM31 20h1v1h-1zM151 36h1v1h-1zM14 32h1v1h-1zM23 31h1v1h-1zM163 37h1v1h-1zM130 20h1v1h-1zM150 30h1v1h-1zM14 21h1v1h-1zM67 36h1v1h-1zM179 37h1v1h-1zM170 29h1v1h-1zM115 34h1v1h-1zM15 9h1v1h-1zM45 36h1v1h-1zM20 34h1v1h-1zM116 29h1v1h-1zM13 22h1v1h-1zM65 23h1v1h-1zM124 42h1v1h-1zM135 44h1v1h-1z"/></g>
-<path fill="#a2f5cf" d="M23 20h5v1h-5zm2-2h1v5h-1zM49 34h3v1h-3zm1-1h1v3h-1zM135 27h5v1h-5zm2-2h1v5h-1zM165 39h3v1h-3zm1-1h1v3h-1zM60 10h3v1h-3z"/>
-<g transform="translate(93 22)">
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="78" viewBox="0 0 114 78" role="img" aria-labelledby="title">
+<title id="title">ProofDesk · Private project</title>
+<style>text { fill: #1f2937 } @media (prefers-color-scheme:dark) { text { fill: #e6edf3 } }</style>
+<defs><linearGradient id="surface" x2="0.6" y2="1"><stop stop-color="#195150"/><stop offset="1" stop-color="#238c74"/></linearGradient></defs>
+<rect x="34" y="4" width="46" height="46" rx="12" fill="url(#surface)"/>
+<rect x="34.5" y="4.5" width="45" height="45" rx="11.5" stroke="#fff" stroke-opacity=".15" fill="none"/>
+<g transform="translate(55 26) scale(1)">
  <path fill="#0a2731" d="M-15-12H4v4h4v4h4v22h-27z"/>
  <path fill="#a2f5cf" d="M-13-15H3v3h3v3h3v24h-22z"/>
  <path fill="#e3ffe7" d="M-11-13H1v7h6v19h-18z"/>
@@ -15,7 +14,7 @@
  <path fill="#ef9160" d="M1 10 14-4l1 1L2 10z"/>
  <path fill="#fff4bb" d="M-1 10V7l2-2 3 3-2 2z"/>
  <path fill="#ff9c79" d="M13-7l3-3h2l1 1v2l-3 3z"/>
-</g></g>
-<g fill="#fffcf5" font-family="Segoe UI,Arial,sans-serif" font-weight="700"><text x="93" y="54" text-anchor="middle" font-size="12">ProofDesk</text>
-<g opacity=".9" transform="translate(-4 0)"><path d="M148 9V8a2 2 0 1 1 4 0v1" fill="none" stroke="#fffcf5" stroke-width="1.1"/><rect x="147" y="9" width="6" height="4.8" rx=".75"/><text x="156" y="13.8" font-size="6.1" letter-spacing=".48">PRIVATE</text></g></g>
+</g>
+<g transform="translate(77 41)"><circle r="8.5" fill="#121d34"/><path d="M-2.2 0v-1.8a2.2 2.2 0 1 1 4.4 0V0" stroke="#ffdc98" fill="none" stroke-width="1.4"/><rect x="-3.6" y="-1" width="7.2" height="5.4" rx="1" fill="#ffdc98"/></g>
+<text x="57" y="70" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500">ProofDesk</text>
 </svg>
