@@ -20,10 +20,3 @@ I build retrieval systems and tool-using agents, then use trace replay and ablat
 ### <img src="./assets/tools.svg" width="24" alt=""> Languages & Tools
 
 <img src="./assets/stack.svg" width="349" alt="Python, FastAPI, TypeScript, React"> <img src="./assets/data.svg" width="356" alt="PostgreSQL, Redis, Qdrant, Docker">
-
-### <img src="./assets/arcade.svg" width="24" alt=""> GitHub Activity
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/calendar.svg">
-  <img src="./assets/activity.svg" width="100%" alt="Reina710’s GitHub contribution calendar with a pixel spaceship">
-</picture>
