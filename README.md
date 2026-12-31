@@ -1,4 +1,4 @@
-<img src="./assets/harbor.svg" width="100%" alt="Reina710 · AI Agents / Retrieval / Backend">
+<img src="./assets/city-at-dusk.png" width="100%" alt="Reina710 · 暮色下的远山与城市灯火">
 
 ### 👋 你好，我是 Reina710
 
