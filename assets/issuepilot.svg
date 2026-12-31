@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="248" viewBox="0 0 186 62" role="img" aria-labelledby="t">
+<title id="t">IssuePilot · Private project</title>
+<defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#14264c"/><stop offset="1" stop-color="#4c4eaa"/></linearGradient></defs>
+<rect width="186" height="62" rx="5" fill="url(#sky)"/>
+<g shape-rendering="crispEdges">
+<g fill="#ffca80"><path opacity="0.36" d="M15 47h1v1h-1zM36 19h1v1h-1zM28 31h1v1h-1zM69 20h1v1h-1zM45 4h1v1h-1zM122 47h1v1h-1zM24 43h1v1h-1zM11 38h1v1h-1zM133 14h1v1h-1zM156 35h1v1h-1zM158 29h1v1h-1zM129 29h1v1h-1zM167 34h1v1h-1zM163 27h1v1h-1zM41 13h1v1h-1zM157 45h1v1h-1zM17 36h1v1h-1zM179 20h1v1h-1z"/><path opacity="0.6" d="M25 36h1v1h-1zM122 43h1v1h-1zM38 31h1v1h-1zM44 36h1v1h-1zM166 26h1v1h-1zM60 12h1v1h-1zM21 7h1v1h-1zM24 37h1v1h-1zM130 31h1v1h-1zM40 45h1v1h-1zM13 17h1v1h-1zM111 4h1v1h-1zM69 34h1v1h-1zM153 43h1v1h-1zM56 39h1v1h-1zM126 21h1v1h-1zM69 20h1v1h-1zM172 30h1v1h-1zM123 11h1v1h-1zM126 26h1v1h-1zM38 38h1v1h-1zM37 9h1v1h-1zM55 4h1v1h-1zM26 36h1v1h-1zM126 17h1v1h-1z"/><path opacity="0.88" d="M32 7h1v1h-1zM6 28h1v1h-1zM21 30h1v1h-1zM176 18h1v1h-1zM18 28h1v1h-1zM27 24h1v1h-1zM117 25h1v1h-1zM46 5h1v1h-1zM41 45h1v1h-1zM13 38h1v1h-1zM151 40h1v1h-1zM68 26h1v1h-1zM159 43h1v1h-1zM164 45h1v1h-1zM52 42h1v1h-1zM54 21h1v1h-1zM46 39h1v1h-1zM156 18h1v1h-1zM116 21h1v1h-1zM66 24h1v1h-1zM114 31h1v1h-1z"/></g>
+<path fill="#95caff" d="M23 20h5v1h-5zm2-2h1v5h-1zM49 34h3v1h-3zm1-1h1v3h-1zM135 27h5v1h-5zm2-2h1v5h-1zM165 39h3v1h-3zm1-1h1v3h-1zM60 10h3v1h-3z"/>
+<g transform="translate(93 22)">
+ <path stroke="#95caff" stroke-width="1" stroke-dasharray="2 2" fill="none" d="M-36 2h4v3h4v2h7v-2h3V1h-4v4h2v3h6v-2h4V3h5"/>
+ <path fill="#14264c" d="M-13-1 20-14 10 18 1 8-6 16-6 5z"/>
+ <path fill="#fff5d8" d="M-17-2 19-15 8 15 0 5z"/>
+ <path fill="#95caff" d="M-5 3 19-15 0 5-4 13z"/>
+ <path fill="#72a2ff" d="M-4 13 0 5 3 8z"/>
+ <path fill="#d8dcff" d="M0 5 19-15 8 15z"/>
+ <path fill="#ffca80" d="M26-7h5v1h-5zm2-2h1v5h-1zM-31-7h3v1h-3z"/>
+</g></g>
+<g fill="#fffcf5" font-family="Segoe UI,Arial,sans-serif" font-weight="700"><text x="93" y="54" text-anchor="middle" font-size="12">IssuePilot</text>
+<g opacity=".9" transform="translate(-4 0)"><path d="M148 9V8a2 2 0 1 1 4 0v1" fill="none" stroke="#fffcf5" stroke-width="1.1"/><rect x="147" y="9" width="6" height="4.8" rx=".75"/><text x="156" y="13.8" font-size="6.1" letter-spacing=".48">PRIVATE</text></g></g>
+</svg>
