@@ -60,7 +60,7 @@
 <rect x="794" y="28" width="14" height="14" rx="3" fill="#9cfaca"><title>2026-10-25</title></rect>
 <rect x="794" y="44" width="14" height="14" rx="3" fill="#1da472"><title>2026-10-26</title></rect>
 <rect x="794" y="60" width="14" height="14" rx="3" fill="#42d594"><title>2026-10-27</title></rect>
-<rect x="956" y="92" width="14" height="14" rx="3" fill="#42d594"><title>2026-12-31</title></rect>
+<rect x="956" y="92" width="14" height="14" rx="3" fill="#9cfaca"><title>2026-12-31</title></rect>
 <g transform="translate(963 148)"><g class="shot" style="animation-name:fire0"><path fill="#4abfff" d="M-2 0h4v9h-4z"/><path fill="#fff9d8" d="M-1 -2h2v8h-2z"/></g></g><g transform="translate(963 99)"><path class="shot" style="animation-name:ping0" fill="none" stroke="#fef6b5" stroke-width="2" d="M-8-3v-5h5M3-8h5v5M8 3v5H3M-3 8h-5V3"/></g>
 <g transform="translate(801 148)"><g class="shot" style="animation-name:fire1"><path fill="#4abfff" d="M-2 0h4v9h-4z"/><path fill="#fff9d8" d="M-1 -2h2v8h-2z"/></g></g><g transform="translate(801 51)"><path class="shot" style="animation-name:ping1" fill="none" stroke="#fef6b5" stroke-width="2" d="M-8-3v-5h5M3-8h5v5M8 3v5H3M-3 8h-5V3"/></g>
 <g transform="translate(783 148)"><g class="shot" style="animation-name:fire2"><path fill="#4abfff" d="M-2 0h4v9h-4z"/><path fill="#fff9d8" d="M-1 -2h2v8h-2z"/></g></g><g transform="translate(783 115)"><path class="shot" style="animation-name:ping2" fill="none" stroke="#fef6b5" stroke-width="2" d="M-8-3v-5h5M3-8h5v5M8 3v5H3M-3 8h-5V3"/></g>
